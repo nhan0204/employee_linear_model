@@ -1,0 +1,7 @@
+.bashrc
+.jupyter/
+.local/
+.npm/
+.sagemaker_sql_editor_api_cache/
+user-default-efs
+.ipynb_checkpoints/
